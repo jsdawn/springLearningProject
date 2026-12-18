@@ -41,6 +41,11 @@
         <module>gateway-service</module>
     </modules>
 
+    <!-- 固定产物名为 <artifactId>.jar（去掉版本号后缀），流水线 module_map 与编排无需随版本变化 -->
+    <build>
+        <finalName>${project.artifactId}</finalName>
+    </build>
+
     <dependencyManagement>
         <dependencies>
             <dependency>
